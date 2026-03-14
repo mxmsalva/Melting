@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-nude: #E8CFCF;
+  --color-beige: #F5EFEA;
+  --color-chocolate: #4A2E2A;
+  --color-pearl: #D8C3A5;
+}
+
+@layer base {
+  body {
+    @apply bg-beige text-chocolate selection:bg-chocolate selection:text-beige;
+  }
+}
+
+.liquid-bg {
+  background: radial-gradient(circle at 50% 50%, #E8CFCF 0%, #F5EFEA 100%);
+}
+
+.glass-card {
+  @apply bg-white/40 backdrop-blur-md border border-chocolate/5;
+}
