@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#F5EFEA"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#4A2E2A" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="58" fill="#4A2E2A">MELTING</text>
+  <text x="50%" y="56%" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" fill="#4A2E2A" fill-opacity="0.75">Categoria</text>
+</svg>

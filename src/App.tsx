@@ -42,29 +42,26 @@ interface Product {
 const PRODUCTS: Product[] = [
   {
     id: 1,
-    name: "Cardigan Manga Corta Mujer",
+    name: "Babydoll Yami",
     price: 189.90,
     category: "Mujer",
-    image: "https://picsum.photos/seed/melting-p1/600/800",
+    image: "/images/products/babydoll-yami.jpeg",
     images: [
-      "https://picsum.photos/seed/melting-p1/600/800",
-      "https://picsum.photos/seed/melting-p1-2/600/800",
-      "https://picsum.photos/seed/melting-p1-3/600/800",
-      "https://picsum.photos/seed/melting-p1-4/600/800"
+      "/images/products/babydoll-yami.jpeg"
     ],
-    description: "Un cardigan delicado y versátil, perfecto para capas ligeras. Tejido con hilos de alta calidad para un acabado suave.",
-    details: ["Material: Viscosa", "Largo de mangas: Corta", "Fit: Regular fit"]
+    description: "Babydoll con caida suave y estilo romantico. Ideal para looks frescos y femeninos en cualquier ocasion.",
+    details: ["Material: A definir", "Largo: Corto", "Fit: Suelto"]
   },
   {
     id: 2,
     name: "Chompa Manga Larga Mujer",
     price: 189.90,
     category: "Mujer",
-    image: "https://picsum.photos/seed/melting-p2/600/800",
+    image: "/images/products/product-placeholder.svg",
     images: [
-      "https://picsum.photos/seed/melting-p2/600/800",
-      "https://picsum.photos/seed/melting-p2-2/600/800",
-      "https://picsum.photos/seed/melting-p2-3/600/800"
+      "/images/products/product-placeholder.svg",
+      "/images/products/product-placeholder.svg",
+      "/images/products/product-placeholder.svg"
     ],
     description: "Chompa de rayas clásicas con un toque moderno. Ideal para días frescos manteniendo la elegancia.",
     details: ["Material: Algodón Orgánico", "Largo de mangas: Larga", "Fit: Oversized"]
@@ -74,10 +71,10 @@ const PRODUCTS: Product[] = [
     name: "Blusa de Seda Fluida",
     price: 149.90,
     category: "Mujer",
-    image: "https://picsum.photos/seed/melting-p3/600/800",
+    image: "/images/products/product-placeholder.svg",
     images: [
-      "https://picsum.photos/seed/melting-p3/600/800",
-      "https://picsum.photos/seed/melting-p3-2/600/800"
+      "/images/products/product-placeholder.svg",
+      "/images/products/product-placeholder.svg"
     ],
     description: "Blusa elegante con caída natural. La pieza central para un look sofisticado.",
     details: ["Material: Seda", "Largo de mangas: Larga", "Fit: Loose fit"]
@@ -87,9 +84,9 @@ const PRODUCTS: Product[] = [
     name: "Pantalón de Lino Consciente",
     price: 189.90,
     category: "Mujer",
-    image: "https://picsum.photos/seed/melting-p4/600/800",
+    image: "/images/products/product-placeholder.svg",
     images: [
-      "https://picsum.photos/seed/melting-p4/600/800"
+      "/images/products/product-placeholder.svg"
     ],
     description: "Comodidad y estilo en una sola prenda. Pantalón de lino transpirable para cualquier ocasión.",
     details: ["Material: Lino", "Fit: Wide leg", "Cintura: Alta"]
@@ -226,7 +223,7 @@ const ProductCategories = ({ setView }: { setView: (v: string) => void }) => {
           onClick={() => setView('listing')}
         >
           <img 
-            src="https://picsum.photos/seed/melting-main-cat/1200/800" 
+            src="/images/categories/category-placeholder.svg" 
             alt="Main Collection" 
             className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-1000"
             referrerPolicy="no-referrer"
@@ -246,7 +243,7 @@ const ProductCategories = ({ setView }: { setView: (v: string) => void }) => {
           onClick={() => setView('listing')}
         >
           <img 
-            src="https://picsum.photos/seed/melting-woman-cat/600/900" 
+            src="/images/categories/category-placeholder.svg" 
             alt="Moda Mujer" 
             className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-1000"
             referrerPolicy="no-referrer"
@@ -267,7 +264,7 @@ const ProductCategories = ({ setView }: { setView: (v: string) => void }) => {
           onClick={() => setView('listing')}
         >
           <img 
-            src="https://picsum.photos/seed/melting-kids-cat/600/900" 
+            src="/images/categories/category-placeholder.svg" 
             alt="Moda Infantil" 
             className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-1000"
             referrerPolicy="no-referrer"
@@ -397,7 +394,7 @@ const ProductDetail = ({ product, onBack }: { product: Product, onBack: () => vo
 
   const handleWhatsApp = () => {
     const message = `Hola Melting! Estoy interesado en el producto: ${product.name} (S/ ${product.price.toFixed(2)}). Talla: ${selectedSize}.`;
-    window.open(`https://wa.me/51900000000?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/51928839275?text=${encodeURIComponent(message)}`, '_blank');
   };
 
   return (
@@ -527,7 +524,7 @@ const AboutUs = () => {
       {/* Hero Section */}
       <section className="relative h-[80vh] overflow-hidden">
         <img 
-          src="https://picsum.photos/seed/melting-team/1920/1080?grayscale" 
+          src="/images/about/about-placeholder.svg" 
           alt="Our Team" 
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
@@ -571,7 +568,7 @@ const AboutUs = () => {
               className="aspect-[3/4] overflow-hidden rounded-sm"
             >
               <img 
-                src={`https://picsum.photos/seed/melting-process-${i}/600/800`} 
+                src="/images/about/about-placeholder.svg" 
                 alt="Process" 
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"
@@ -625,7 +622,7 @@ const ValueProposition = () => {
           className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-chocolate/5 shadow-2xl shadow-chocolate/10"
         >
           <img 
-            src="https://picsum.photos/seed/melting-fashion/1200/1500" 
+            src="/images/home/home-placeholder.svg" 
             alt="Fashion Model" 
             className="object-cover w-full h-full hover:scale-105 transition-transform duration-1000"
             referrerPolicy="no-referrer"
